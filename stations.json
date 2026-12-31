@@ -1,4 +1,4 @@
-{"updated": "2026-12-31T07:58Z", "stations": [
+{"updated": "2026-12-31T08:01Z", "stations": [
   {"id": "akashvani-tamil-nadu", "name": "Akashvani Tamil Nadu", "nameTamil": "சென்னை வானொலி நிலையம்", "broadcasts": [{"city": "Chennai", "frequency": 720.0, "band": "AM"}], "streams": ["https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8", "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8"]},
   {"id": "fm-gold-chennai", "name": "FM Gold Chennai", "broadcasts": [{"city": "Chennai", "frequency": 100.1}], "streams": ["https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8", "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"]},
   {"id": "fm-rainbow-chennai", "name": "FM Rainbow Chennai", "broadcasts": [{"city": "Chennai", "frequency": 101.4}], "streams": ["https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8", "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"]},
@@ -103,8 +103,6 @@
   {"id": "sivan-radio", "name": "Sivan Radio", "genre": "Devotional - Sivan songs", "streams": ["https://sivanradio.radioca.st/stream"]},
   {"id": "paaddu", "name": "Paaddu", "genre": "Devotional", "streams": ["https://sugu.radioca.st/stream/;stream/1"]},
   {"id": "omradio", "name": "OMradio", "genre": "Hindu devotional · Singapore", "streams": ["https://playerservices.streamtheworld.com/api/livestream-redirect/OMRADIO_S01AAC_SC"]},
-  {"id": "catholic-tamil-radio", "name": "Catholic Tamil Radio", "nameTamil": "தேவமாதா சர்வதேச வானொலி", "genre": "Christian - Catholic", "streams": ["https://listen.radioking.com/radio/224683/stream/268186"]},
-  {"id": "theophony-tamil-christian-radio", "name": "Theophony Tamil Christian Radio", "genre": "Christian - gospel songs · India", "streams": ["https://stream.theophony.com/listen/theophony_tamil_radio/radio.aac"]},
   {"id": "sooriyan-fm", "name": "Sooriyan FM", "genre": "Film hits, news · Sri Lanka", "streams": ["https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden"]},
   {"id": "shakthi-fm", "name": "Shakthi FM", "genre": "Film hits, news · Sri Lanka", "streams": ["https://mbc.thestreamtech.com:8086/stream"]},
   {"id": "vasantham-fm", "name": "Vasantham FM", "nameTamil": "வசந்தம்", "genre": "Film hits, talk · Sri Lanka", "streams": ["https://cp12.serverse.com/proxy/vasanthamfm?mp=/stream"]},
