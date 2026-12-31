@@ -1,4 +1,4 @@
-{"updated": "2026-12-31T02:43Z", "stations": [
+{"updated": "2026-12-31T07:58Z", "stations": [
   {"id": "akashvani-tamil-nadu", "name": "Akashvani Tamil Nadu", "nameTamil": "சென்னை வானொலி நிலையம்", "broadcasts": [{"city": "Chennai", "frequency": 720.0, "band": "AM"}], "streams": ["https://radio.wavespb.com/live/d533f2af4f49bd6f/d533f2af4f49bd6f.m3u8", "https://air.pc.cdn.bitgravity.com/air/live/pbaudio025/playlist.m3u8"]},
   {"id": "fm-gold-chennai", "name": "FM Gold Chennai", "broadcasts": [{"city": "Chennai", "frequency": 100.1}], "streams": ["https://radio.wavespb.com/live/84ad819b3f45dc08/84ad819b3f45dc08.m3u8", "https://air.pc.cdn.bitgravity.com/air/live/pbaudio021/playlist.m3u8"]},
   {"id": "fm-rainbow-chennai", "name": "FM Rainbow Chennai", "broadcasts": [{"city": "Chennai", "frequency": 101.4}], "streams": ["https://radio.wavespb.com/live/b20ff2fc0bb34b3d/b20ff2fc0bb34b3d.m3u8", "https://air.pc.cdn.bitgravity.com/air/live/pbaudio022/playlist.m3u8"]},
@@ -33,7 +33,6 @@
   {"id": "kadal-osai-fm", "name": "Kadal Osai FM", "broadcasts": [{"city": "Ramanathapuram", "area": "Pamban", "frequency": 90.4}], "streams": ["https://streamasiacdn.atc-labs.com/kadalosaifm.aac"]},
   {"id": "mop-fm", "name": "MOP FM", "broadcasts": [{"city": "Chennai", "frequency": 107.8}], "streams": ["https://streamasiacdn.atc-labs.com/mopfmchennai.aac"]},
   {"id": "sona-fm", "name": "Sona FM", "broadcasts": [{"city": "Salem", "area": "Yercaud", "frequency": 107.8}], "streams": ["https://streamasiacdn.atc-labs.com/valliapparadio.aac"]},
-  {"id": "dnet-fm", "name": "DNET FM", "broadcasts": [{"city": "Vellore", "area": "Pernambut", "frequency": 90.8}], "streams": ["https://streamasiacdn.atc-labs.com/dnetfm.aac"]},
   {"id": "ganesa-fm", "name": "Ganesa FM", "broadcasts": [{"city": "Chengalpattu", "area": "Paiyanoor", "frequency": 88.8}], "streams": ["https://streamasiacdn.atc-labs.com/ganesafm.aac"]},
   {"id": "shyamalavani", "name": "Shyamalavani", "broadcasts": [{"city": "Madurai", "frequency": 90.4}], "streams": ["https://osaicast1.angalainnovations.in/listen/shyamalavani/radio.mp3"]},
   {"id": "siragugal", "name": "Siragugal", "broadcasts": [{"city": "Karur", "area": "Panchamadevi", "frequency": 89.6}], "streams": ["http://117.241.19.61:88/broadwave.mp3"]},
